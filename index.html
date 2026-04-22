@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Motivation Generator</title>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts for Modern Typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Link to external CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <!-- Theme Toggle Button -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle Dark Mode" title="Toggle Dark/Light Mode">
+            <i class="fas fa-moon"></i>
+        </button>
+
+        <h1>Daily Motivation</h1>
+
+        <!-- Quote Display Area -->
+        <div class="quote-container" id="quoteContainer">
+            <div class="quote-text">
+                <i class="fas fa-quote-left"></i>
+                <span id="quote">Loading inspiration...</span>
+                <i class="fas fa-quote-right"></i>
+            </div>
+            <div class="quote-author" id="author">- </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="buttons">
+            <button class="btn-secondary" id="copyBtn" title="Copy to clipboard">
+                <i class="fas fa-copy"></i> Copy
+            </button>
+            <button class="btn-primary" id="newQuoteBtn">
+                <i class="fas fa-sync-alt"></i> New Quote
+            </button>
+            <button class="btn-secondary" id="shareBtn" title="Share quote">
+                <i class="fas fa-share-alt"></i> Share
+            </button>
+        </div>
+    </div>
+
+    <!-- Link to external JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
